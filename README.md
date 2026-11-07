@@ -2,9 +2,16 @@
 
 [![task](https://img.shields.io/badge/Task-Enabled-brightgreen?style=for-the-badge&logo=task&logoColor=white)](https://taskfile.dev/#/)
 
-> [!WARNING]
-> This project is currently in active development (v0.1.6) and is **not production-ready**.
-> Features may change, and breaking changes may occur without notice. **Use this MCP server at your own risk.**
+> [!IMPORTANT]
+> **Repository Archived & Deprecated**: ChangeDetection.io now provides first-class, official MCP support directly in core.
+>
+> Please use the official MCP implementation:
+>
+> - **Official Documentation:** [changedetection.io/MCP](https://changedetection.io/MCP)
+> - **Glama Connector:** [Official ChangeDetection.io MCP](https://glama.ai/mcp/connectors/io.changedetection/change-detectionio-official-mcp)
+> - **Upstream Project:** [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io)
+>
+> This repository is archived and preserved for historical reference only.
 
 A Rust implementation of a [ChangeDetection.io](https://changedetection.io/) [MCP (Model Context Protocol) server](https://modelcontextprotocol.io/docs/getting-started/intro). This server connects to a ChangeDetection.io instance and exposes tools to monitor website changes via the Model Context Protocol.
 
@@ -13,17 +20,17 @@ A Rust implementation of a [ChangeDetection.io](https://changedetection.io/) [MC
 The server provides a consolidated set of tools for efficient interaction, optimized for lower token usage and better context management.
 
 - **`watch_ops`**: Comprehensive watch management.
-    - **Actions:** `List`, `Search`, `Get`, `Create`, `Update`, `Delete`, `Trigger`, `Pause`, `Unpause`, `Mute`, `Unmute`, `Import`, `SetSelectors`, `SetFetcher`, `ConfigureNotifications`, `ListErrors`, `ListByProcessor`.
+  - **Actions:** `List`, `Search`, `Get`, `Create`, `Update`, `Delete`, `Trigger`, `Pause`, `Unpause`, `Mute`, `Unmute`, `Import`, `SetSelectors`, `SetFetcher`, `ConfigureNotifications`, `ListErrors`, `ListByProcessor`.
 - **`tag_ops`**: Management of watch tags.
-    - **Actions:** `List`, `Create`, `Get`, `Update`, `Delete`.
+  - **Actions:** `List`, `Create`, `Get`, `Update`, `Delete`.
 - **`notification_ops`**: Global notification endpoint management.
-    - **Actions:** `List`, `Add`, `Update`, `Delete`.
+  - **Actions:** `List`, `Add`, `Update`, `Delete`.
 - **`history_ops`**: Watch history, snapshots, and diffs.
-    - **Actions:** `GetHistory`, `GetDiff`, `GetContent`, `GetScreenshot`, `ListAll`, `SetLimit`, `GetInfo`.
+  - **Actions:** `GetHistory`, `GetDiff`, `GetContent`, `GetScreenshot`, `ListAll`, `SetLimit`, `GetInfo`.
 - **`system_ops`**: System discovery and global settings.
-    - **Actions:** `GetInfo`, `GetSpec`, `ListFetchers`, `ListProxies`, `GetSettings`, `ListProcessors`.
+  - **Actions:** `GetInfo`, `GetSpec`, `ListFetchers`, `ListProxies`, `GetSettings`, `ListProcessors`.
 - **`maintenance_ops`**: System maintenance tasks.
-    - **Actions:** `Backup`, `Export`.
+  - **Actions:** `Backup`, `Export`.
 
 ### 📚 MCP Resources
 
