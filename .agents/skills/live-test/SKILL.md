@@ -1,8 +1,14 @@
+---
+name: live-test
+description: Runs live CI suite against a real ChangeDetection.io instance using credentials from .env. Trigger: /live-test, "live test", "run live tests", "task test:live".
+---
+
 # /live-test
 
 Runs the live CI suite against a real ChangeDetection.io instance using credentials from `.env`.
 
 ## Description
+
 This skill verifies the ChangeDetection.io MCP server against a live running instance using environment variables for authentication.
 
 ## Protocol

@@ -7,8 +7,7 @@ target/
 **/*.rs.bk
 
 # Documentation and Project Management
-conductor/
-.gemini/
+.agents/
 Taskfile.yml
 README.md
 LICENSE

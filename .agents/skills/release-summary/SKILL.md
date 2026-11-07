@@ -1,8 +1,14 @@
+---
+name: release-summary
+description: Generates clean GitHub release summary based on git logs. Trigger: /release-summary, "release summary", "generate release notes".
+---
+
 # /release-summary [range]
 
 Generates a clean, professional GitHub release summary based on git logs.
 
 ## Description
+
 This skill retrieves the git commit logs for a specified range (or defaults to the latest two tags) and formats them into a categorized, structured release summary suitable for GitHub.
 
 ## Protocol
@@ -19,11 +25,11 @@ This skill retrieves the git commit logs for a specified range (or defaults to t
    - Run `git log --pretty=format:"- %s" <range>` where `<range>` is the determined range.
 
 3. **Generate and Format the Release Summary:**
-   - Categorize the commit messages into the following markdown sections (using `###` for headers):
-     - ### 🚀 **New Features** (for commits starting with `feat`)
-     - ### 🐛 **Bug Fixes** (for commits starting with `fix`)
-     - ### ✨ **Improvements** (for commits starting with `refactor`, `perf`, `style`)
-     - ### 📝 **Documentation** (for commits starting with `docs`)
+   - Categorize the commit messages into the following markdown sections:
+     - `### 🚀 New Features` (for commits starting with `feat`)
+     - `### 🐛 Bug Fixes` (for commits starting with `fix`)
+     - `### ✨ Improvements` (for commits starting with `refactor`, `perf`, `style`)
+     - `### 📝 Documentation` (for commits starting with `docs`)
    - Clean up the commit messages:
      - Strip the type prefix (e.g. "feat:", "fix:").
      - If a scope is present (e.g., "auth:"), keep it (e.g., `auth: add token validation` -> `auth: Add token validation`).

@@ -1,8 +1,14 @@
+---
+name: release
+description: Automates versioning, tagging, and deployment for the project. Trigger: /release, "release", "cut release", "tag release".
+---
+
 # /release
 
 Automates the versioning, tagging, and deployment process for the project.
 
 ## Description
+
 This skill handles the end-to-end release process: extracting the current version, incrementing the patch version, updating configuration and documentation, committing changes, creating git tags, and pushing atomically to the remote repository.
 
 ## Protocol

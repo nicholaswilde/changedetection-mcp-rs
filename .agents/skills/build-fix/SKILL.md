@@ -1,8 +1,14 @@
+---
+name: build-fix
+description: Builds the project for specified architecture, fixes compilation issues, and runs tests. Trigger: /build-fix, "build fix", "fix build", "build architecture".
+---
+
 # /build-fix <architecture>
 
 Builds the project for the specified architecture (defaults to amd64), fixes compilation issues, and runs the test-fix skill upon success.
 
 ## Description
+
 This skill compiles the ChangeDetection.io MCP server for a specific architecture, handles any compilation or cross-compilation issues, and ensures code quality by running subsequent validation tests.
 
 ## Protocol

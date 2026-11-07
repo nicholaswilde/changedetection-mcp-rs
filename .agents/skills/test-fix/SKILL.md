@@ -1,8 +1,14 @@
+---
+name: test-fix
+description: Runs full CI test suite (fmt, lint, clippy, cargo tests) and autonomously fixes failures. Trigger: /test-fix, "test fix", "fix tests", "task test:ci".
+---
+
 # /test-fix
 
 Runs the full CI test suite (fmt, lint, clippy, cargo tests) and autonomously fixes failures.
 
 ## Description
+
 This skill ensures the ChangeDetection.io MCP server codebase conforms to formatting, linting, quality, and testing standards. It actively detects violations and applies automatic or surgical corrections.
 
 ## Protocol
